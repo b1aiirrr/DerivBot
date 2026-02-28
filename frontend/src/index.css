@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.terminal-card {
+  @apply bg-card border border-border p-4 rounded-md shadow-lg transition-all hover:border-accent/50;
+}
+
+.flash-new {
+  animation: flash 1s ease-out;
+}
+
+@keyframes flash {
+  0% { @apply bg-accent/20; }
+  100% { @apply bg-transparent; }
+}

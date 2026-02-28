@@ -1,0 +1,12 @@
+deriv-api
+asyncio
+fastapi
+uvicorn
+supabase
+pandas
+pandas-ta
+python-dotenv
+websockets
+pydantic
+pydantic-settings
+requests
